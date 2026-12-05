@@ -27,6 +27,10 @@ I work at the intersection of medical devices, mechanical design and electronics
 
 30+ verified Coursera certificates and specializations in healthcare AI, MATLAB programming and digital health — including the **AI in Healthcare Capstone**. Full list on my [LinkedIn](https://www.linkedin.com/in/farrukh-latif-6b748938b/).
 
+## 💼 Freelance
+
+Available for freelance SolidWorks, KiCad PCB and MATLAB work → [fiverr.com/farrukhlatif6](https://www.fiverr.com/farrukhlatif6)
+
 ## 📊 GitHub Stats
 
 ![Farrukh's GitHub stats](https://github-readme-stats.vercel.app/api?username=farrukhlatif06&show_icons=true&theme=default)
